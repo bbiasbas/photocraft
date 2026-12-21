@@ -26,7 +26,7 @@ readiness; treat it as an upper bound.
 | M11 Automation + formats | 🟡 | MCP (headless + live bridge), batch, Image Processor, prefs over MCP; DoD test passes (10 agent tasks over MCP, `automation/tests/agent_tasks.rs`); since 2026-10-07 the CLI rejects unknown flags and answers `<subcommand> --help`, batch runs report same-name outputs instead of overwriting them, MCP `command_batch` steps can start background jobs, and headless saves never flatten over the opened file; JP2 / DICOM / DPX / C2PA pending |
 | M12 Pro parity | 🟡 | CMYK / Lab / Indexed / Bitmap / Duotone, ICC + soft proofing, channels + Quick Mask, smart-object stack modes, artboards, layer comps; print, HDR, photomerge, timeline pending |
 
-**Menu parity: 532 / 625 (85.1%)** on 2026-10-01, up from 224 (35.8%) the day before. See [`parity.md`](parity.md).
+**Historical menu wiring:** 532 / 625 (85.1%) on 2026-10-01, up from 224 (35.8%) the day before. For the current command-dispatch count, see [`parity.md`](parity.md). This is not behavior or fidelity parity.
 
 ## Honest parity assessment (2026-10-05)
 
@@ -103,7 +103,7 @@ unchanged.
 
 ### Where we're going (priority order)
 
-1. **Ship the fixes:** cut 0.2.1 once the current batch lands, so users validate them.
+1. **Ship the fixes:** send verified fixes through the release process and collect user feedback.
 2. **PSD fidelity to 170/170** with round trips, plus the Photoshop-authored reference set for smart
    filters, the text engine and effect shapes (https://github.com/storytold/photocraft-corpus, fetched by
    `cargo xtask corpus --all`); enforce floors in `corpus.rs`.
