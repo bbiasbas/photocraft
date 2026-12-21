@@ -12,4 +12,4 @@ Security hardening is cross-cutting rather than a replacement for those product 
 6. broader parser fuzzing and malicious-input regression corpora;
 7. dependency policy and release SBOM/provenance.
 
-Only the documentation foundation in item 1 is established by this book. Later controls remain proposed until implemented and tested.
+The threat model, authenticated TCP control, workspace-rooted file access and several request and resource limits are implemented. General method scopes, remaining resource limits and audit events are still open. See [Automation security model](../automation/security-model.md) for the implementation boundary.
